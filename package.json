@@ -1,0 +1,12 @@
+{
+  "name": "thought-journal",
+  "version": "1.0.0",
+  "description": "A tiny thought journal on Cloudflare Pages, backed by KV.",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.78.0"
+  }
+}
